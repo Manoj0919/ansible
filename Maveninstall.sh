@@ -1,7 +1,8 @@
 #script for install softwares
 
 # Step 1: Switch to Root User
-echo ( sudo su - )
+c = sudo su - 
+echo ( c  )
 #Step 2: Install Java 17 (JDK 17)
 # For JDK 17 a
 sudo ( yum install wget -y )
