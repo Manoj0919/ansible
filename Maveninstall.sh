@@ -1,8 +1,8 @@
 # Step 1: Switch to Root User
-sudo su -
+echo ( sudo su - )
 #Step 2: Install Java 17 (JDK 17)
 # For JDK 17
-yum install wget -y
+sudo ( yum install wget -y )
 
 # In case of ubuntu or debian O.S
 # apt install wget -y
