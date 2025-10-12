@@ -15,3 +15,4 @@ sudo chown -R ec2-user:ec2-user /opt/tomcat
 sudo chmod +x /opt/tomcat/bin/startup.sh
 sudo chmod +x /opt/tomcat/bin/shutdown.sh
 sudo chmod +x /opt/tomcat/bin/catalina.sh
+#
