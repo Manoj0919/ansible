@@ -10,6 +10,7 @@ sudo ( yum install wget -y )
 
 cd /opt
 echo ( pwd )
+echo ( "Downloading java " )
 sudo  wget https://download.java.net/openjdk/jdk17.0.0.1/ri/openjdk-17.0.0.1+2_linux-x64_bin.tar.gz
 sudo tar -xvzf openjdk-17.0.0.1+2_linux-x64_bin.tar.gz
 sudo rm openjdk-17.0.0.1+2_linux-x64_bin.tar.gz
